@@ -1,0 +1,14 @@
+/Users/mac/GithubUserActivity/bin/Debug/net9.0/GithubUserActivity
+/Users/mac/GithubUserActivity/bin/Debug/net9.0/GithubUserActivity.deps.json
+/Users/mac/GithubUserActivity/bin/Debug/net9.0/GithubUserActivity.runtimeconfig.json
+/Users/mac/GithubUserActivity/bin/Debug/net9.0/GithubUserActivity.dll
+/Users/mac/GithubUserActivity/bin/Debug/net9.0/GithubUserActivity.pdb
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.AssemblyInfoInputs.cache
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.AssemblyInfo.cs
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.csproj.CoreCompileInputs.cache
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.dll
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/refint/GithubUserActivity.dll
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.pdb
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/GithubUserActivity.genruntimeconfig.cache
+/Users/mac/GithubUserActivity/obj/Debug/net9.0/ref/GithubUserActivity.dll
